@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "953582660651",
+    "project_id": "ejemplologin-8490a",
+    "storage_bucket": "ejemplologin-8490a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:953582660651:android:35eb9a5e5a20f91ab58e6e",
+        "android_client_info": {
+          "package_name": "villagrana.edwing.ejemploauthfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEvzO0IYJwz6qjMKbJlFKEQsggkd3Kp9M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
