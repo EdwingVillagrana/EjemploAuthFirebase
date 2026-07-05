@@ -34,7 +34,7 @@ import villagrana.edwing.ejemploauthfirebase.ui.theme.SelectedField
 import villagrana.edwing.ejemploauthfirebase.ui.theme.UnselectedField
 
 @Composable
-fun LoginScreen(auth: FirebaseAuth) {
+fun LoginScreen(auth: FirebaseAuth, navigateToHome: () -> Unit) {
     var email: String by remember { mutableStateOf("") }
     var password: String by remember { mutableStateOf("") }
 
@@ -101,6 +101,7 @@ fun LoginScreen(auth: FirebaseAuth) {
             auth.signInWithEmailAndPassword(email, password).addOnCompleteListener { task ->
                 if (task.isSuccessful) {
                     // Sign in success, update UI with the signed-in user's information
+                    navigateToHome()
                     Log.i("aris", "LOGIN OK")
                 } else {
                     // If sign in fails, display a message to the user.
